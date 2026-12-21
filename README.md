@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&duration=2800&pause=800&color=14B8A6&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Building+AI%2C+IoT+and+web+products;Data+Analysis+Intern+%40+Ministry+of+Education;Smart+India+Hackathon+2024+Semi-Finalist" alt="Typing intro" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-0f766e?style=for-the-badge)](https://harsh-2111.github.io/Harsh-Portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-0f766e?style=for-the-badge)](https://harshportfolio-topaz.vercel.app/)
 [![Resume](https://img.shields.io/badge/Resume-Download-f59e0b?style=for-the-badge)](https://github.com/Harsh-2111/Harsh-Portfolio/raw/main/Harsh_Savalia_Resume.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/harsh-savalia-7671043b4)
 [![Email](https://img.shields.io/badge/Email-Say_hi-d14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshsavalia75@gmail.com)
@@ -154,7 +154,7 @@ Analysed Uber's yearly records and built an interactive dashboard used for predi
 
 ### Let's build something together
 
-**[Visit my portfolio](https://harsh-2111.github.io/Harsh-Portfolio/)** &nbsp;•&nbsp; **[Email me](mailto:harshsavalia75@gmail.com)**
+**[Visit my portfolio](https://harshportfolio-topaz.vercel.app/)** &nbsp;•&nbsp; **[Email me](mailto:harshsavalia75@gmail.com)**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f59e0b,50:0f766e,100:020617&height=120&section=footer" width="100%" alt="" />
 
