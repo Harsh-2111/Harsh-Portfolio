@@ -25,67 +25,108 @@ const harsh = {
 };
 ```
 
-## 🚀 Things I've built
+## 🗂️ Project files
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://industrial-ai-monitoring-944569304425.asia-southeast1.run.app/"><img src="https://raw.githubusercontent.com/Harsh-2111/Harsh-Portfolio/main/images/project-uber.png" width="100%" alt="🏭 Industrial AI Monitoring" /></a>
-<h3>🏭 Industrial AI Monitoring</h3>
-<sub>AI · Team project · In progress</sub>
-<p>Upload an image, detect the industrial fault and get an actionable report.</p>
-<p><code>Python · LangChain · NVIDIA API · OpenCV · FastAPI</code></p>
-<a href="https://industrial-ai-monitoring-944569304425.asia-southeast1.run.app/"><b>🔗 Live demo</b></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://harsh-2111.github.io/hk-final-nm-leave/"><img src="https://raw.githubusercontent.com/Harsh-2111/Harsh-Portfolio/main/images/hostel-portal.png" width="100%" alt="🏠 Smart Hostel Leave Portal" /></a>
-<h3>🏠 Smart Hostel Leave Portal</h3>
-<sub>Full-stack · Beta testing</sub>
-<p>Digital leave approvals and QR gate passes between students and faculty.</p>
-<p><code>React · Node.js · Express</code></p>
-<a href="https://harsh-2111.github.io/hk-final-nm-leave/"><b>🔗 Live demo</b></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://idbi-hackathon-smoky.vercel.app/"><img src="https://raw.githubusercontent.com/Harsh-2111/Harsh-Portfolio/main/images/idbi-unnati.png" width="100%" alt="🏦 IDBI Unnati" /></a>
-<h3>🏦 IDBI Unnati</h3>
-<sub>IDBI Bank Unnati Hackathon</sub>
-<p>A banking prototype taken from idea to working full-stack app.</p>
-<p><code>React · Node.js · MongoDB</code></p>
-<a href="https://idbi-hackathon-smoky.vercel.app/"><b>🔗 Live demo</b></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://seva-health-project.github.io/seva-health/"><img src="https://raw.githubusercontent.com/Harsh-2111/Harsh-Portfolio/main/images/seva-health.png" width="100%" alt="🏥 Seva Health" /></a>
-<h3>🏥 Seva Health</h3>
-<sub>Healthcare · Rural access</sub>
-<p>Digitises patient records so doctors in low-connectivity areas can reach them.</p>
-<p><code>HTML · CSS · JS · Node.js</code></p>
-<a href="https://seva-health-project.github.io/seva-health/"><b>🔗 Live demo</b></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://isro-climate-digital-twin-1029403934379.asia-southeast1.run.app/"><img src="https://raw.githubusercontent.com/Harsh-2111/Harsh-Portfolio/main/images/isro-project.png" width="100%" alt="🛰️ Climate Digital Twin" /></a>
-<h3>🛰️ Climate Digital Twin</h3>
-<sub>Space tech · Hackathon</sub>
-<p>A climate intelligence platform with a Gemini AI assistant.</p>
-<p><code>Gemini AI</code></p>
-<a href="https://isro-climate-digital-twin-1029403934379.asia-southeast1.run.app/"><b>🔗 Live demo</b></a>
-</td>
-<td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/Harsh-2111/Harsh-Portfolio/main/images/machine-monitoring.png" width="100%" alt="📡 Machine Monitoring" />
-<h3>📡 Machine Monitoring</h3>
-<sub>IoT</sub>
-<p>Live industrial telemetry with automatic temperature and pressure alerts.</p>
-<p><code>C++ · Blynk · Cisco</code></p>
-<b>⚙️ Hardware build</b>
-</td>
-</tr>
-</table>
+<sub>Tap any project to open it 👇</sub>
+
+<details open>
+<summary><b>01 &nbsp;|&nbsp; 🏭 Industrial AI Monitoring</b> &nbsp;<i>AI · Team project · In progress</i></summary>
+<br>
+
+> **The challenge:** Spotting an industrial fault from a photo
+
+Upload an image, detect the industrial fault and get an actionable report.
+
+<img src="https://raw.githubusercontent.com/Harsh-2111/Harsh-Portfolio/main/images/project-uber.png" width="100%" alt="🏭 Industrial AI Monitoring" />
+
+**Built with:** `Python · LangChain · NVIDIA API · OpenCV · FastAPI`
+
+<a href="https://industrial-ai-monitoring-944569304425.asia-southeast1.run.app/"><img src="https://img.shields.io/badge/Try_it_live-%E2%86%92-0f766e?style=for-the-badge" alt="Try it live" /></a>
+
+</details>
 
 <details>
-<summary><b>📊 One more: Smart Dashboard for Uber (Power BI)</b></summary>
+<summary><b>02 &nbsp;|&nbsp; 🏠 Smart Hostel Leave Portal</b> &nbsp;<i>Full-stack · Beta testing</i></summary>
+<br>
+
+> **The challenge:** Hostel leave approvals that need automating
+
+Digital leave approvals and QR gate passes between students and faculty.
+
+<img src="https://raw.githubusercontent.com/Harsh-2111/Harsh-Portfolio/main/images/hostel-portal.png" width="100%" alt="🏠 Smart Hostel Leave Portal" />
+
+**Built with:** `React · Node.js · Express`
+
+<a href="https://harsh-2111.github.io/hk-final-nm-leave/"><img src="https://img.shields.io/badge/Try_it_live-%E2%86%92-0f766e?style=for-the-badge" alt="Try it live" /></a>
+
+</details>
+
+<details>
+<summary><b>03 &nbsp;|&nbsp; 🏦 IDBI Unnati</b> &nbsp;<i>IDBI Bank Unnati Hackathon</i></summary>
+<br>
+
+> **The challenge:** Turning a banking hackathon idea into a working app
+
+A banking prototype taken from idea to working full-stack app.
+
+<img src="https://raw.githubusercontent.com/Harsh-2111/Harsh-Portfolio/main/images/idbi-unnati.png" width="100%" alt="🏦 IDBI Unnati" />
+
+**Built with:** `React · Node.js · MongoDB`
+
+<a href="https://idbi-hackathon-smoky.vercel.app/"><img src="https://img.shields.io/badge/Try_it_live-%E2%86%92-0f766e?style=for-the-badge" alt="Try it live" /></a>
+
+</details>
+
+<details>
+<summary><b>04 &nbsp;|&nbsp; 🏥 Seva Health</b> &nbsp;<i>Healthcare · Rural access</i></summary>
+<br>
+
+> **The challenge:** Patient records in low-connectivity areas
+
+Digitises patient records so doctors in low-connectivity areas can reach them.
+
+<img src="https://raw.githubusercontent.com/Harsh-2111/Harsh-Portfolio/main/images/seva-health.png" width="100%" alt="🏥 Seva Health" />
+
+**Built with:** `HTML · CSS · JS · Node.js`
+
+<a href="https://seva-health-project.github.io/seva-health/"><img src="https://img.shields.io/badge/Try_it_live-%E2%86%92-0f766e?style=for-the-badge" alt="Try it live" /></a>
+
+</details>
+
+<details>
+<summary><b>05 &nbsp;|&nbsp; 🛰️ Climate Digital Twin</b> &nbsp;<i>Space tech · Hackathon</i></summary>
+<br>
+
+> **The challenge:** Making climate data easier to explore
+
+A climate intelligence platform with a Gemini AI assistant.
+
+<img src="https://raw.githubusercontent.com/Harsh-2111/Harsh-Portfolio/main/images/isro-project.png" width="100%" alt="🛰️ Climate Digital Twin" />
+
+**Built with:** `Gemini AI`
+
+<a href="https://isro-climate-digital-twin-1029403934379.asia-southeast1.run.app/"><img src="https://img.shields.io/badge/Try_it_live-%E2%86%92-0f766e?style=for-the-badge" alt="Try it live" /></a>
+
+</details>
+
+<details>
+<summary><b>06 &nbsp;|&nbsp; 📡 Machine Monitoring</b> &nbsp;<i>IoT</i></summary>
+<br>
+
+> **The challenge:** Watching machine temperature and pressure in real time
+
+Live industrial telemetry with automatic temperature and pressure alerts.
+
+<img src="https://raw.githubusercontent.com/Harsh-2111/Harsh-Portfolio/main/images/machine-monitoring.png" width="100%" alt="📡 Machine Monitoring" />
+
+**Built with:** `C++ · Blynk · Cisco`
+
+<img src="https://img.shields.io/badge/Hardware_build-IoT-f59e0b?style=for-the-badge" alt="Hardware build" />
+
+</details>
+
+<details>
+<summary><b>07 &nbsp;|&nbsp; 📊 Smart Dashboard for Uber</b> &nbsp;<i>Power BI</i></summary>
 <br>
 
 Analysed Uber's yearly records and built an interactive dashboard used for predictive analysis.
